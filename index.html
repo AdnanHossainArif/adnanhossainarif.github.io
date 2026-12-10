@@ -1,217 +1,660 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Md. Adnan Hossain Arif | HR Operations Professional</title>
-  <meta name="description" content="HR portfolio featuring recruitment, HR operations and people analytics projects.">
+  <meta name="description" content="Professional portfolio of Md. Adnan Hossain Arif, HR Operations professional with experience in people management, HR administration and recruitment.">
+
   <style>
-    :root{--ink:#172b4d;--muted:#5e6c84;--line:#e5eaf0;--bg:#fff;--soft:#f6f8fb;--accent:#2868a8}
-    *{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-    .wrap{max-width:1020px;margin:auto;padding:0 24px}
-    header{border-bottom:1px solid var(--line);background:#fff}
-    nav{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:20px}
-    .brand{font-weight:800;letter-spacing:.08em;font-size:1.15rem}
-    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.92rem}
-    .hero{padding:76px 0 62px;display:grid;grid-template-columns:1.5fr .8fr;gap:42px;align-items:center}
-    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}
-    h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;margin:12px 0}
-    h2{font-size:1.65rem;margin:0 0 12px} p{color:var(--muted)}
-    .portrait{width:100%;max-width:250px;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--soft);border:1px solid var(--line)}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-    .btn{display:inline-block;padding:10px 16px;border:1px solid var(--ink);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:650}
-    .primary{background:var(--ink);color:#fff}
-    section{padding:48px 0;border-top:1px solid var(--line)}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}
-    .tag{display:inline-block;background:var(--soft);color:var(--accent);padding:4px 9px;border-radius:20px;font-size:.78rem;margin:4px 4px 0 0}
-    .small{font-size:.9rem}.muted{color:var(--muted)} footer{padding:28px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
-    @media(max-width:700px){.hero{grid-template-columns:1fr;padding:48px 0}.portrait{max-width:180px;grid-row:1}.grid{grid-template-columns:1fr}nav{align-items:flex-start;padding:18px 0;flex-direction:column}nav a{margin:0 14px 0 0}}
+    :root {
+      --navy: #172b4d;
+      --blue: #2868a8;
+      --light-blue: #eaf2fa;
+      --ink: #24344d;
+      --muted: #65748b;
+      --white: #ffffff;
+      --bg: #f7f9fc;
+      --line: #e5eaf0;
+      --shadow: 0 12px 35px rgba(23,43,77,.07);
+    }
+
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(1120px, 90%); margin: auto; }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: .04em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: .88rem;
+      color: var(--muted);
+      font-weight: 600;
+      transition: .2s;
+    }
+
+    .nav-links a:hover { color: var(--blue); }
+
+    .hero {
+      padding: 95px 0 90px;
+      background: linear-gradient(135deg,#f7faff 0%,#eaf2fa 100%);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      text-transform: uppercase;
+      font-size: .78rem;
+      letter-spacing: .17em;
+      font-weight: 800;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(2.7rem,6vw,4.6rem);
+      line-height: 1.1;
+      letter-spacing: -.045em;
+      margin: 18px 0;
+    }
+
+    .hero-description {
+      max-width: 650px;
+      font-size: 1.06rem;
+      color: var(--muted);
+    }
+
+    .hero-photo-wrap {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-photo {
+      width: 290px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 24px;
+      border: 8px solid white;
+      box-shadow: var(--shadow);
+    }
+
+    .buttons {
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 21px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: .92rem;
+      transition: .25s;
+    }
+
+    .btn-primary { background: var(--navy); color: white; }
+    .btn-primary:hover { background: var(--blue); transform: translateY(-2px); }
+
+    .btn-outline {
+      border: 1px solid var(--navy);
+      color: var(--navy);
+      background: white;
+    }
+
+    .btn-outline:hover { background: var(--light-blue); }
+
+    .intro-strip {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+      padding: 28px 0;
+    }
+
+    .intro-item {
+      padding: 17px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+    }
+
+    .intro-item:last-child { border-right: 0; }
+    .intro-item strong { display: block; color: var(--navy); font-size: 1.25rem; }
+    .intro-item span { color: var(--muted); font-size: .84rem; }
+
+    section { padding: 82px 0; scroll-margin-top: 85px; }
+
+    .section-heading { margin-bottom: 35px; }
+
+    .section-label {
+      color: var(--blue);
+      text-transform: uppercase;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .15em;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem,4vw,2.5rem);
+      line-height: 1.2;
+      margin: 9px 0;
+    }
+
+    .section-subtitle { color: var(--muted); max-width: 650px; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .about-card, .info-card, .project-card, .skill-card, .education-card, .cert-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-card p { color: var(--muted); }
+    .info-card { background: var(--light-blue); border: 0; }
+    .info-card h3 { color: var(--navy); margin-top: 0; }
+    .info-card p { font-size: .92rem; color: var(--muted); }
+
+    .experience-section, .projects-section, .education-section {
+      background: var(--bg);
+    }
+
+    .timeline {
+      border-left: 2px solid #cbdced;
+      padding-left: 28px;
+      margin-left: 9px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 28px;
+      background: white;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -37px;
+      top: 30px;
+      width: 14px;
+      height: 14px;
+      background: var(--blue);
+      border: 4px solid white;
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px #cbdced;
+    }
+
+    .timeline-item h3, .project-card h3, .skill-card h3 {
+      color: var(--navy);
+      margin: 8px 0;
+    }
+
+    .meta { color: var(--blue); font-size: .86rem; font-weight: 700; }
+    .timeline-item ul { padding-left: 20px; color: var(--muted); }
+    .timeline-item li { margin: 8px 0; }
+
+    .tag {
+      display: inline-block;
+      background: var(--light-blue);
+      color: var(--blue);
+      border-radius: 30px;
+      padding: 5px 11px;
+      font-size: .76rem;
+      font-weight: 700;
+      margin: 3px;
+    }
+
+    .project-grid, .skills-grid, .education-grid, .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 20px;
+    }
+
+    .project-card { transition: .25s; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(23,43,77,.11); }
+    .project-card p, .skill-card p, .education-card p, .cert-card p { color: var(--muted); }
+    .project-card ul { color: var(--muted); padding-left: 20px; }
+    .project-link { color: var(--blue); font-weight: 750; font-size: .9rem; }
+    .project-link:hover { text-decoration: underline; }
+
+    .project-number {
+      color: #c4d8eb;
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    .skills-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .skill-card { box-shadow: none; }
+    .skill-card h3 { margin-top: 0; }
+
+    .education-card, .cert-card { box-shadow: none; }
+    .education-card h3, .cert-card h3 { color: var(--navy); margin: 5px 0; }
+
+    .language-list { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .contact-section {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .contact-section h2 { color: white; }
+    .contact-section p { color: #d6e1ef; }
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .contact-links a {
+      border: 1px solid #7185a1;
+      color: white;
+      padding: 10px 17px;
+      border-radius: 8px;
+      font-weight: 650;
+    }
+
+    .contact-links a:hover { background: var(--blue); border-color: var(--blue); }
+
+    footer {
+      background: #10213c;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 24px 15px;
+      font-size: .85rem;
+    }
+
+    @media(max-width:800px) {
+      .nav-inner { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+      .nav-links { gap: 13px; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero { padding: 60px 0; }
+      .hero-photo-wrap { grid-row: 1; }
+      .hero-photo { width: 220px; height: 265px; }
+      .intro-strip { grid-template-columns: 1fr; gap: 0; }
+      .intro-item { border-right: 0; border-bottom: 1px solid var(--line); }
+      section { padding: 60px 0; }
+    }
+
+    @media(max-width:560px) {
+      .container { width: 91%; }
+      .project-grid, .skills-grid, .education-grid, .cert-grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 10px 15px; }
+      .nav-links a { font-size: .82rem; }
+      h1 { font-size: 2.65rem; }
+      .timeline { padding-left: 20px; }
+      .timeline-item { padding: 19px; }
+      .timeline-item::before { left: -29px; }
+      .buttons .btn { width: 100%; text-align: center; }
+    }
   </style>
 </head>
+
 <body>
-<header><div class="wrap"><nav>
-  <div class="brand">MD ADNAN HOSSAIN ARIF</div>
-  <div>
-  <a href="#about">About</a>
-  <a href="#experience">Experience</a>
-  <a href="#skills">Skills</a>
-  <a href="#certifications">Certifications</a>
-  <a href="#contact">Contact</a>
-</div>
-</nav></div></header>
-<main class="wrap">
-  <section class="hero" style="border:0">
-    <div>
-      <div class="eyebrow">HR Operations Professional</div>
-<h1>People-focused.<br>Process-driven.<br>Growth-oriented.</h1>
-<p>Management graduate with hands-on experience in HR Operations, employee administration, attendance and leave management, payroll coordination and team supervision. Passionate about building effective people practices through structured processes and data-driven decision-making.</p>
-      <div class="actions"><a class="btn primary" href="#projects">Explore Projects</a><a class="btn" href="assets/Arif_Resume.pdf" target="_blank" rel="noopener">View Resume</a></div>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="logo" href="#home">ADNAN HOSSAIN ARIF</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">HR Operations Professional</div>
+        <h1>People-focused.<br>Process-driven.<br>Growth-oriented.</h1>
+        <p class="hero-description">
+          Management graduate with hands-on experience in HR Operations,
+          employee administration, payroll coordination and team supervision.
+          Passionate about effective people practices and data-driven decisions.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projects">Explore My Projects</a>
+          <a class="btn btn-outline" href="assets/Arif_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/profile.png" alt="Md. Adnan Hossain Arif">
+      </div>
     </div>
-    <!-- Add your approved original portrait as assets/profile.jpg and update this src. -->
-    <img class="portrait" src="assets/profile.png" alt="Md. Adnan Hossain Arif">
   </section>
+
+  <div class="container intro-strip">
+    <div class="intro-item"><strong>20 Members</strong><span>Team Supervision</span></div>
+    <div class="intro-item"><strong>15%</strong><span>Operating Cost Reduction</span></div>
+    <div class="intro-item"><strong>70%+</strong><span>Store Growth Contribution</span></div>
+  </div>
+
   <section id="about">
-  <h2>About Me</h2>
-  <p>I am an HR Operations professional with an MBA in Management and practical experience in employee administration, attendance and leave management, payroll processing, team coordination and workplace operations. In my current role, I supervise a 20-member team, support day-to-day HR activities and contribute to operational efficiency.</p>
-  <p>I am continuously developing my expertise in Recruitment & Selection, Bangladesh Labour Act-2006 & Rules-2015, HR Analytics and employee relations, with a strong interest in building structured, people-focused HR practices.</p>
-  <p class="small"><strong>Career Focus:</strong> HR Operations, HR Executive, Recruitment & Talent Acquisition, HR Administration and People Analytics.</p>
-</section>
-<section id="experience">
-  <h2>Professional Experience</h2>
-  <p>My professional experience in HR operations, people management and business operations.</p>
-  <article class="card">
-    <span class="tag">Current Position</span>
-    <h3>Executive - HR Operations</h3>
-    <p><strong>Prianka Community Centre</strong> | Dhaka, Bangladesh</p>
-    <p class="small muted">May 2025 – Present</p>
-    <ul>
-      <li>Manage and supervise a 20-member team, coordinating daily activities and monitoring work performance.</li>
-      <li>Maintain employee attendance and leave records and coordinate monthly payroll processing to ensure timely salary payments.</li>
-      <li>Support employee relations by resolving workplace disagreements fairly and maintaining operational continuity.</li>
-      <li>Reduced operating costs by 15% through expense monitoring, voucher documentation and vendor negotiations.</li>
-      <li>Coordinate 15–20 monthly events involving approximately 500–800 guests, ensuring smooth day-to-day operations.</li>
-      <li>Handle customer inquiries and support relationship management through online and direct communication.</li>
-    </ul>
-  </article>
-  <article class="card" style="margin-top:16px">
-    <h3>E-commerce Operations Manager (Freelance)</h3>
-    <p><strong>Walmart USA Marketplace</strong> | Remote</p>
-    <p class="small muted">June 2020 – July 2023</p>
-    <ul>
-      <li>Recruited and trained team members to support e-commerce operations.</li>
-      <li>Assigned responsibilities and monitored team schedules and individual performance against monthly targets.</li>
-      <li>Contributed to more than 70% store growth through coordinated team operations and business execution.</li>
-    </ul>
-  </article>
-</section>
-<section id="projects">
-    <h2>Featured Projects</h2>
-    <p>Practical learning projects using fictional or anonymized data.</p>
-    <div class="grid">
-<article class="card">
-  <span class="tag">HR Project | Excel</span>
-  <h3>Recruitment & Selection Management System</h3>
-  <p class="small">An Excel-based recruitment management tool designed to organize candidate information, track screening progress, record interview evaluations and monitor recruitment activities.</p>
-  <p class="small"><strong>Key Features:</strong></p>
-  <ul>
-    <li>Candidate Information Tracker</li>
-    <li>Application & Screening Status</li>
-    <li>Interview Evaluation Tracking</li>
-    <li>Recruitment Activity Monitoring</li>
-  </ul>
-  <a href="Recruitment_Selection_Management_System.xlsx" target="_blank" rel="noopener">View / Download Excel Project →</a>
-  <br><br>
-  <a href="projects/recruitment-management/README.md">Project Documentation →</a>
-</article>
-      <article class="card"><span class="tag">Coming next</span><h3>Employee Attendance & Leave Tracker</h3><p class="small">A structured HR operations workbook for attendance and leave monitoring.</p></article>
-      <article class="card"><span class="tag">Coming next</span><h3>HR Analytics Dashboard</h3><p class="small">Workforce metrics, absence patterns and employee movement analysis.</p></article>
-      <article class="card"><span class="tag">Coming next</span><h3>Employee Onboarding Framework</h3><p class="small">A practical checklist and joining-process guide for new employees.</p></article>
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">Get to know me</div>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <p>
+            I am an HR Operations professional with an MBA in Management and
+            practical experience in employee administration, attendance and
+            leave management, payroll processing, team coordination and
+            workplace operations.
+          </p>
+          <p>
+            In my current role, I supervise a 20-member team, support day-to-day
+            HR activities and contribute to operational efficiency. I am
+            continuously developing my expertise in Recruitment & Selection,
+            Bangladesh Labour Act 2006 & Rules 2015, HR Analytics and employee relations.
+          </p>
+        </div>
+        <aside class="info-card">
+          <h3>Career Focus</h3>
+          <p>HR Operations</p>
+          <p>HR Executive & Administration</p>
+          <p>Recruitment & Talent Acquisition</p>
+          <p>People Analytics</p>
+        </aside>
+      </div>
     </div>
   </section>
+
+  <section class="experience-section" id="experience">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">My journey</div>
+        <h2>Professional Experience</h2>
+        <p class="section-subtitle">Experience in HR operations, people management and business operations.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="tag">Current Position</span>
+          <h3>Executive - HR Operations</h3>
+          <div class="meta">Prianka Community Centre | Dhaka, Bangladesh</div>
+          <p class="meta">May 2025 – Present</p>
+          <ul>
+            <li>Manage and supervise a 20-member team, coordinating daily activities and monitoring work performance.</li>
+            <li>Maintain employee attendance and leave records and coordinate monthly payroll processing.</li>
+            <li>Support employee relations by resolving workplace disagreements fairly.</li>
+            <li>Reduced operating costs by 15% through expense monitoring, voucher documentation and vendor negotiations.</li>
+            <li>Coordinate 15–20 monthly events involving approximately 500–800 guests.</li>
+            <li>Handle customer inquiries and support relationship management.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <h3>E-commerce Operations Manager (Freelance)</h3>
+          <div class="meta">Walmart USA Marketplace | Remote</div>
+          <p class="meta">June 2020 – July 2023</p>
+          <ul>
+            <li>Recruited and trained team members to support e-commerce operations.</li>
+            <li>Assigned responsibilities and monitored team schedules and individual performance.</li>
+            <li>Contributed to more than 70% store growth through coordinated team operations.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">Practical work</div>
+        <h2>Featured HR Projects</h2>
+        <p class="section-subtitle">Practical learning projects using fictional or anonymized data.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <span class="tag">Completed | Excel</span>
+          <h3>Recruitment & Selection Management System</h3>
+          <p>An Excel-based recruitment coordination workbook for candidate tracking, screening, interview evaluation and recruitment reporting.</p>
+          <ul>
+            <li>Candidate Information Tracker</li>
+            <li>Application & Screening Status</li>
+            <li>Interview Evaluation Tracking</li>
+            <li>Recruitment Metrics Dashboard</li>
+          </ul>
+          <a class="project-link" href="projects/recruitment-management/Recruitment_Selection_Management_System.xlsx">View / Download Excel →</a>
+          <br><br>
+          <a class="project-link" href="projects/recruitment-management/README.md">Read Project Documentation →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <span class="tag">Planned Project</span>
+          <h3>Employee Attendance & Leave Tracker</h3>
+          <p>A structured HR operations workbook concept for attendance records, leave monitoring and monthly summaries.</p>
+          <span class="meta">Development planned</span>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">03</div>
+          <span class="tag">Planned Project</span>
+          <h3>HR Analytics Dashboard</h3>
+          <p>A learning project concept focused on workforce metrics, absence patterns and employee movement analysis.</p>
+          <span class="meta">Development planned</span>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">04</div>
+          <span class="tag">Planned Project</span>
+          <h3>Employee Onboarding Framework</h3>
+          <p>A practical checklist and joining-process guide concept for creating a consistent new employee experience.</p>
+          <span class="meta">Development planned</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="skills">
-  <h2>Core Skills & Competencies</h2>
-  <div class="grid">
-    <article class="card">
-      <h3>HR Operations</h3>
-      <span class="tag">Attendance & Leave Management</span>
-      <span class="tag">Payroll Processing</span>
-      <span class="tag">Employee Records</span>
-      <span class="tag">HR Documentation</span>
-      <span class="tag">Recruitment & Staff Training</span>
-      <span class="tag">Employee Relations</span>
-    </article>
-    <article class="card">
-      <h3>People & Administration</h3>
-      <span class="tag">Team Supervision</span>
-      <span class="tag">Conflict Resolution</span>
-      <span class="tag">Workforce Coordination</span>
-      <span class="tag">Administrative Operations</span>
-      <span class="tag">Vendor Negotiation</span>
-      <span class="tag">Cost Control</span>
-    </article>
-    <article class="card">
-      <h3>Technical Skills</h3>
-      <span class="tag">Microsoft Excel</span>
-      <span class="tag">Microsoft Word</span>
-      <span class="tag">PowerPoint</span>
-      <span class="tag">Google Sheets</span>
-      <span class="tag">Google Workspace</span>
-      <span class="tag">Reporting & Data Handling</span>
-    </article>
-    <article class="card">
-      <h3>HR Knowledge</h3>
-      <span class="tag">Bangladesh Labour Act 2006</span>
-      <span class="tag">Labour Rules 2015</span>
-      <span class="tag">HR Analytics</span>
-      <span class="tag">People Analytics</span>
-    </article>
-  </div>
-</section>
-  <section id="education">
-  <h2>Education</h2>
-  <div class="grid">
-    <article class="card">
-      <h3>MBA in Management</h3>
-      <p>Mohammadpur Kendriya College</p>
-      <p class="small">2023 | CGPA: 2.97 / 4.00</p>
-    </article>
-    <article class="card">
-      <h3>BBA in Management</h3>
-      <p>Mohammadpur Kendriya College</p>
-      <p class="small">2022 | CGPA: 2.73 / 4.00</p>
-    </article>
-    <article class="card">
-      <h3>Higher Secondary Certificate (HSC)</h3>
-      <p>Sher-e-Bangla Nagar Govt. Boys High School</p>
-      <p class="small">2018 | Business Studies</p>
-    </article>
-    <article class="card">
-      <h3>Secondary School Certificate (SSC)</h3>
-      <p>Dakshin Kafrul Model High School</p>
-      <p class="small">2015 | Business Studies</p>
-    </article>
-  </div>
-</section>
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">What I bring</div>
+        <h2>Skills & Competencies</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>HR Operations</h3>
+          <span class="tag">Attendance & Leave</span>
+          <span class="tag">Payroll Processing</span>
+          <span class="tag">Employee Records</span>
+          <span class="tag">HR Documentation</span>
+          <span class="tag">Recruitment</span>
+          <span class="tag">Employee Relations</span>
+        </article>
+        <article class="skill-card">
+          <h3>People & Administration</h3>
+          <span class="tag">Team Supervision</span>
+          <span class="tag">Conflict Resolution</span>
+          <span class="tag">Workforce Coordination</span>
+          <span class="tag">Administrative Operations</span>
+          <span class="tag">Vendor Negotiation</span>
+          <span class="tag">Cost Control</span>
+        </article>
+        <article class="skill-card">
+          <h3>Technical Skills</h3>
+          <span class="tag">Microsoft Excel</span>
+          <span class="tag">Microsoft Word</span>
+          <span class="tag">PowerPoint</span>
+          <span class="tag">Google Sheets</span>
+          <span class="tag">Google Workspace</span>
+          <span class="tag">Reporting & Data Handling</span>
+        </article>
+        <article class="skill-card">
+          <h3>HR Knowledge</h3>
+          <span class="tag">Bangladesh Labour Act 2006</span>
+          <span class="tag">Labour Rules 2015</span>
+          <span class="tag">HR Analytics</span>
+          <span class="tag">People Analytics</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="education-section" id="education">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">Academic background</div>
+        <h2>Education</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <h3>MBA in Management</h3>
+          <p>Mohammadpur Kendriya College</p>
+          <span class="meta">2023 | CGPA 2.97 / 4.00</span>
+        </article>
+        <article class="education-card">
+          <h3>BBA in Management</h3>
+          <p>Mohammadpur Kendriya College</p>
+          <span class="meta">2022 | CGPA 2.73 / 4.00</span>
+        </article>
+        <article class="education-card">
+          <h3>Higher Secondary Certificate</h3>
+          <p>Sher-e-Bangla Nagar Govt. Boys High School</p>
+          <span class="meta">2018 | Business Studies</span>
+        </article>
+        <article class="education-card">
+          <h3>Secondary School Certificate</h3>
+          <p>Dakshin Kafrul Model High School</p>
+          <span class="meta">2015 | Business Studies</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">Continuous learning</div>
+        <h2>Certifications</h2>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h3>Bangladesh Labour Act & Rules Masterclass</h3>
+          <p>ENSDI | July 2026</p>
+          <span class="meta">Credential ID: ENSDI 14115</span>
+        </article>
+        <article class="cert-card">
+          <h3>Certificate in HR Analytics</h3>
+          <p>Simplilearn SkillUp</p>
+        </article>
+        <article class="cert-card">
+          <h3>Excel Essentials for Workplace Productivity</h3>
+          <p>Passport to Earning Bangladesh</p>
+        </article>
+        <article class="cert-card">
+          <h3>Computer Fundamentals and Office Applications</h3>
+          <p>EDGE Project | University of Dhaka</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="languages">
-  <h2>Languages</h2>
-  <div>
-    <span class="tag">Bangla – Native</span>
-    <span class="tag">English – Professional Working Proficiency</span>
-    <span class="tag">Hindi – Conversational</span>
-  </div>
-</section>
-<section id="certifications">
-  <h2>Certifications & Professional Development</h2>
-  <div class="grid">
-    <article class="card">
-      <h3>Bangladesh Labour Act & Rules Masterclass</h3>
-      <p>ENSDI | July 2026</p>
-      <p class="small">Credential ID: ENSDI 14115</p>
-    </article>
-    <article class="card">
-      <h3>Certificate in HR Analytics</h3>
-      <p>Simplilearn SkillUp</p>
-    </article>
-    <article class="card">
-      <h3>Excel Essentials for Workplace Productivity</h3>
-      <p>Passport to Earning Bangladesh</p>
-    </article>
-    <article class="card">
-      <h3>Computer Fundamentals and Office Applications</h3>
-      <p>EDGE Project | University of Dhaka</p>
-    </article>
-  </div>
-</section>
-  <section id="contact">
-  <h2>Let's Connect</h2>
-  <p>I'm interested in opportunities in HR, Recruitment and HR Operations.</p>
-  <p>
-    <a href="https://www.linkedin.com/in/md-adnan-hossain-arif/" target="_blank" rel="noopener">LinkedIn</a> ·
-    <a href="https://github.com/AdnanHossainArif" target="_blank" rel="noopener">GitHub</a> ·
-    <a href="mailto:arifhossain0092@gmail.com">Email</a>
-  </p>
-</section>
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label">Communication</div>
+        <h2>Languages</h2>
+      </div>
+      <div class="language-list">
+        <span class="tag">Bangla — Native</span>
+        <span class="tag">English — Professional Working Proficiency</span>
+        <span class="tag">Hindi — Conversational</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-label" style="color:#a9c9e8">Get in touch</div>
+      <h2>Let's Connect</h2>
+      <p>Interested in opportunities in HR, Recruitment and HR Operations.</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/md-adnan-hossain-arif/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/AdnanHossainArif" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:arifhossain0092@gmail.com">Email Me</a>
+        <a href="assets/Arif_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer><div class="wrap">© 2026 Md. Adnan Hossain Arif · HR Portfolio</div></footer>
-</body></html>
+
+<footer>
+  © 2026 Md. Adnan Hossain Arif · HR Professional Portfolio
+</footer>
+
+</body>
+</html>
