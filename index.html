@@ -1020,6 +1020,84 @@ html {
     transform: translateY(-5px);
   }
 }
+
+/* =================================
+   SCROLL REVEAL ANIMATION
+================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger effect for cards */
+.experience-card,
+.project-card,
+.skill-card,
+.education-card,
+.cert-item {
+  transition:
+    opacity 0.8s ease,
+    transform 0.6s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* =================================
+   NAVIGATION UNDERLINE ANIMATION
+================================= */
+
+.nav-links a {
+  position: relative;
+  padding-bottom: 7px;
+}
+
+.nav-links a:not(.nav-cta)::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #2563eb;
+  border-radius: 5px;
+  transition: width 0.35s ease;
+}
+
+.nav-links a:not(.nav-cta):hover::after {
+  width: 100%;
+}
+
+/* =================================
+   ANIMATED STATISTICS
+================================= */
+
+.highlight-number {
+  font-variant-numeric: tabular-nums;
+  display: inline-block;
+}
+
+/* Smooth section appearance */
+section {
+  scroll-margin-top: 90px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
 </style>
 </head>
 
@@ -1553,5 +1631,134 @@ html {
       Designed with purpose and built for professional growth.
     </p>
   </footer>
+
+/* =================================
+   PORTFOLIO INTERACTIVE ANIMATIONS
+================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* 1. SCROLL REVEAL */
+
+  const revealElements = document.querySelectorAll(
+    "#about, #experience, #projects, #skills, #education, #certifications, #contact, .experience-card, .project-card, .skill-card, .education-card, .cert-item"
+  );
+
+  revealElements.forEach(function (element) {
+    element.classList.add("reveal");
+  });
+
+  if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver(
+      function (entries, observer) {
+
+        entries.forEach(function (entry) {
+
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+
+        });
+
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
+      }
+    );
+
+    revealElements.forEach(function (element) {
+      revealObserver.observe(element);
+    });
+
+  } else {
+
+    revealElements.forEach(function (element) {
+      element.classList.add("visible");
+    });
+
+  }
+
+
+  /* 2. ANIMATED STATISTICS COUNTER */
+
+  const counters = document.querySelectorAll(".highlight-number");
+
+  function animateCounter(element) {
+
+    if (element.dataset.animated === "true") return;
+
+    element.dataset.animated = "true";
+
+    const originalText = element.textContent.trim();
+    const match = originalText.match(/^([\d.]+)(.*)$/);
+
+    if (!match) return;
+
+    const target = parseFloat(match[1]);
+    const suffix = match[2];
+
+    const duration = 1800;
+    const startTime = performance.now();
+
+    function updateCounter(currentTime) {
+
+      const progress = Math.min(
+        (currentTime - startTime) / duration,
+        1
+      );
+
+      const easedProgress = 1 - Math.pow(1 - progress, 3);
+      const currentValue = target * easedProgress;
+
+      const displayValue = Number.isInteger(target)
+        ? Math.floor(currentValue)
+        : currentValue.toFixed(1);
+
+      element.textContent = displayValue + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(updateCounter);
+      } else {
+        element.textContent = originalText;
+      }
+
+    }
+
+    requestAnimationFrame(updateCounter);
+  }
+
+
+  if ("IntersectionObserver" in window) {
+
+    const counterObserver = new IntersectionObserver(
+      function (entries, observer) {
+
+        entries.forEach(function (entry) {
+
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+
+        });
+
+      },
+      { threshold: 0.5 }
+    );
+
+    counters.forEach(function (counter) {
+      counterObserver.observe(counter);
+    });
+
+  } else {
+
+    counters.forEach(animateCounter);
+
+  }
+
+});
 </body>
 </html>
