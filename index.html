@@ -11,6 +11,25 @@
   <meta name="author" content="Md. Adnan Hossain Arif">
 
   <meta name="theme-color" content="#ffffff">
+  
+<meta name="description" content="Professional portfolio of Md. Adnan Hossain Arif, HR Operations professional with experience in people operations, administration, recruitment and analytics.">
+
+<meta name="author" content="Md. Adnan Hossain Arif">
+
+<meta name="theme-color" content="#ffffff">
+
+<!-- Social Media Preview -->
+<meta property="og:type" content="website">
+
+<meta property="og:title" content="Md. Adnan Hossain Arif | HR & Operations Portfolio">
+
+<meta property="og:description" content="Explore my professional experience, HR projects, skills and expertise in HR Operations, Administration and People Analytics.">
+
+<meta property="og:url" content="https://adnanhossainarif.github.io/">
+
+<meta name="twitter:card" content="summary">
+
+<meta name="robots" content="index, follow">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1098,6 +1117,651 @@ section {
     transition: none;
   }
 }
+
+/* ==========================================
+   FINAL PORTFOLIO DESIGN UPGRADE
+   Phases 1–4 | Modern Corporate Edition
+========================================== */
+
+/* ---------- 1. GLOBAL VISUAL POLISH ---------- */
+
+:root {
+  --navy: #102a43;
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --light-blue: #eff6ff;
+  --background: #ffffff;
+  --surface: #f8fafc;
+  --text: #334155;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card-bg: #ffffff;
+  --nav-bg: rgba(255,255,255,.94);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  overflow-x: hidden;
+  transition: background .3s ease, color .3s ease;
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #102a43;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+/* ---------- 2. PREMIUM NAVIGATION ---------- */
+
+.navbar {
+  background: var(--nav-bg);
+  box-shadow: 0 4px 24px rgba(15,23,42,.035);
+  transition: background .3s ease, box-shadow .3s ease;
+}
+
+.nav-inner {
+  min-height: 78px;
+}
+
+.brand {
+  font-size: 15px;
+  letter-spacing: -.45px;
+}
+
+.nav-links {
+  gap: 22px;
+}
+
+.nav-links a {
+  position: relative;
+  padding: 9px 0;
+  transition: color .25s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0;
+  height: 2px;
+  border-radius: 5px;
+  background: var(--blue);
+  transition: width .3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a.active {
+  color: var(--blue);
+}
+
+.nav-cta {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.nav-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(37,99,235,.22);
+}
+
+/* Theme toggle */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--card-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-2px);
+}
+
+/* ---------- 3. HERO ENHANCEMENT ---------- */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(96,165,250,.22), transparent 32%),
+    radial-gradient(circle at 15% 85%, rgba(37,99,235,.08), transparent 35%),
+    linear-gradient(135deg,#f8fbff 0%,#eff6ff 55%,#eaf2ff 100%);
+}
+
+.hero h1 {
+  letter-spacing: -2.5px;
+  line-height: 1.12;
+}
+
+.hero-description {
+  line-height: 1.85;
+}
+
+.profile-frame {
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow:
+    0 25px 65px rgba(15,23,42,.13),
+    0 0 0 10px rgba(255,255,255,.25);
+  transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.profile-frame:hover {
+  transform: translateY(-8px) rotate(0deg);
+  box-shadow:
+    0 30px 70px rgba(37,99,235,.2),
+    0 0 0 12px rgba(96,165,250,.12);
+}
+
+/* ---------- 4. STATISTICS ---------- */
+
+.highlights {
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 8px 30px rgba(15,23,42,.025);
+}
+
+.highlight-item {
+  padding: 8px 12px;
+}
+
+.highlight-number {
+  display: inline-block;
+  font-size: 32px;
+  font-weight: 800;
+  transition: transform .3s ease;
+}
+
+.highlight-item:hover .highlight-number {
+  transform: translateY(-4px) scale(1.08);
+}
+
+/* ---------- 5. SECTION HEADINGS ---------- */
+
+.section-label {
+  letter-spacing: 2.2px;
+}
+
+.section-title {
+  letter-spacing: -1.1px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 4px;
+  margin-top: 15px;
+  border-radius: 20px;
+  background: linear-gradient(90deg,#2563eb,#60a5fa);
+}
+
+/* ---------- 6. EXPERIENCE TIMELINE ---------- */
+
+.experience-list {
+  position: relative;
+  padding-left: 30px;
+}
+
+.experience-list::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #2563eb,
+    #93c5fd,
+    transparent
+  );
+}
+
+.experience-card {
+  position: relative;
+  border-radius: 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 25px rgba(15,23,42,.035);
+}
+
+.experience-card::after {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 34px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #2563eb;
+  border: 4px solid #dbeafe;
+  box-sizing: content-box;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(37,99,235,.10);
+}
+
+.experience-card li {
+  line-height: 1.8;
+}
+
+/* ---------- 7. FEATURED PROJECT ---------- */
+
+.project-card {
+  position: relative;
+  background: var(--card-bg);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(15,23,42,.035);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.project-card:first-child {
+  grid-column: 1 / -1;
+  border-color: rgba(37,99,235,.3);
+  background:
+    linear-gradient(135deg,rgba(239,246,255,.65),transparent 65%),
+    var(--card-bg);
+}
+
+.project-card:first-child .project-icon {
+  width: 58px;
+  height: 58px;
+  font-size: 27px;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 20px 45px rgba(37,99,235,.11);
+}
+
+.project-card:first-child::after {
+  content: "FEATURED PROJECT";
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: #1d4ed8;
+  background: #dbeafe;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.project-links a {
+  display: inline-block;
+  padding: 9px 12px;
+  border-radius: 7px;
+  background: #eff6ff;
+  transition: .25s ease;
+}
+
+.project-links a:hover {
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+}
+
+/* ---------- 8. SKILLS ---------- */
+
+.skill-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  box-shadow: 0 7px 22px rgba(15,23,42,.025);
+}
+
+.skill-card h3 {
+  position: relative;
+  padding-left: 15px;
+}
+
+.skill-card h3::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  border-radius: 5px;
+  background: #2563eb;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(37,99,235,.09);
+}
+
+/* ---------- 9. EDUCATION & CERTIFICATES ---------- */
+
+.education-card,
+.cert-item {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.education-card:hover,
+.cert-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(37,99,235,.09);
+}
+
+/* ---------- 10. SCROLL REVEAL FIX ---------- */
+
+/* This rule must remain after the card styles */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity .75s ease,
+    transform .75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 11. BACK TO TOP ---------- */
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 999;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 13px;
+  background: #2563eb;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(37,99,235,.25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: .3s ease;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: #1d4ed8;
+  transform: translateY(-4px);
+}
+
+/* ---------- 12. DARK MODE ---------- */
+
+body[data-theme="dark"] {
+  --background: #0b1220;
+  --surface: #111c2e;
+  --card-bg: #172338;
+  --text: #dbeafe;
+  --muted: #a7b7cc;
+  --border: #2b3c55;
+  --nav-bg: rgba(11,18,32,.94);
+  --light-blue: #172b49;
+  color: var(--text);
+  background: var(--background);
+}
+
+body[data-theme="dark"] .navbar,
+body[data-theme="dark"] .highlights,
+body[data-theme="dark"] .experience-card,
+body[data-theme="dark"] .project-card,
+body[data-theme="dark"] .skill-card,
+body[data-theme="dark"] .education-card,
+body[data-theme="dark"] .cert-item {
+  background-color: var(--card-bg);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+body[data-theme="dark"] .experience-section,
+body[data-theme="dark"] .skills-section {
+  background: var(--surface);
+}
+
+body[data-theme="dark"] .brand,
+body[data-theme="dark"] .nav-links a,
+body[data-theme="dark"] .section-title,
+body[data-theme="dark"] .experience-card h3,
+body[data-theme="dark"] .project-card h3,
+body[data-theme="dark"] .skill-card h3,
+body[data-theme="dark"] .education-card h3,
+body[data-theme="dark"] .cert-item strong {
+  color: #eaf2ff;
+}
+
+body[data-theme="dark"] .focus-card {
+  background: #172b49;
+  border-color: #2b4770;
+}
+
+body[data-theme="dark"] .focus-list li {
+  color: #dbeafe;
+  border-color: #2b4770;
+}
+
+body[data-theme="dark"] .tag {
+  background: #243650;
+  color: #dbeafe;
+}
+
+body[data-theme="dark"] .project-card:first-child {
+  background: linear-gradient(135deg,#1a3152,#172338);
+}
+
+body[data-theme="dark"] .hero {
+  background:
+    radial-gradient(circle at 85% 20%,rgba(37,99,235,.25),transparent 35%),
+    linear-gradient(135deg,#101d32,#152b49);
+}
+
+body[data-theme="dark"] .hero h1,
+body[data-theme="dark"] .hero-subtitle {
+  color: #f1f5f9;
+}
+
+body[data-theme="dark"] .hero-description {
+  color: #c0d0e4;
+}
+
+body[data-theme="dark"] .availability {
+  background: #172b49;
+  color: #bbf7d0;
+  border-color: #28543d;
+}
+
+body[data-theme="dark"] .btn-outline {
+  background: #172338;
+  color: #eaf2ff;
+  border-color: #405675;
+}
+
+body[data-theme="dark"] .theme-toggle {
+  background: #172338;
+  color: #eaf2ff;
+  border-color: #405675;
+}
+
+body[data-theme="dark"] .highlight-item {
+  border-color: var(--border);
+}
+
+body[data-theme="dark"] .planned {
+  background: #172338;
+}
+
+body[data-theme="dark"] .planned-label {
+  background: #30435e;
+  color: #dbeafe;
+}
+
+/* ---------- 13. MOBILE RESPONSIVENESS ---------- */
+
+@media (max-width: 900px) {
+  .nav-inner {
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .theme-toggle {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-inner {
+    flex-direction: column;
+    padding: 12px 0;
+    gap: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding: 8px 2px;
+    scrollbar-width: thin;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .theme-toggle {
+    align-self: flex-end;
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px,8vw,48px);
+    letter-spacing: -1.5px;
+  }
+
+  .profile-frame {
+    width: 225px;
+    height: 265px;
+  }
+
+  .experience-list {
+    padding-left: 23px;
+  }
+
+  .experience-list::before {
+    left: 5px;
+  }
+
+  .experience-card::after {
+    left: -24px;
+  }
+
+  .project-card:first-child {
+    grid-column: auto;
+  }
+
+  .project-card:first-child::after {
+    top: 15px;
+    right: 15px;
+  }
+
+  .highlight-number {
+    font-size: 22px;
+  }
+
+  .highlight-text {
+    font-size: 10px;
+  }
+
+  .back-to-top {
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand {
+    font-size: 13px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .highlight-grid {
+    gap: 5px;
+  }
+
+  .highlight-text {
+    font-size: 9px;
+  }
+}
+
+/* ---------- 14. REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
 </style>
 </head>
 
@@ -1114,10 +1778,17 @@ section {
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </nav>
 
-      <a href="#contact" class="nav-cta">Let's Connect</a>
+      <button class="theme-toggle" id="themeToggle"
+        type="button" aria-label="Switch to dark mode"
+        aria-pressed="false">
+  <span id="themeIcon" aria-hidden="true">☾</span>
+  <span id="themeLabel">Dark Mode</span>
+</button>
+<a href="#contact" class="nav-cta">Let's Connect</a>
     </div>
   </header>
 
@@ -1624,6 +2295,10 @@ section {
 
   </main>
 
+  <button class="back-to-top" id="backToTop"
+        type="button" aria-label="Back to top">
+  ↑
+</button>
   <!-- Footer -->
   <footer>
     <p>
@@ -1631,40 +2306,36 @@ section {
       Designed with purpose and built for professional growth.
     </p>
   </footer>
-  <script>
-/* =================================
-   PORTFOLIO INTERACTIVE ANIMATIONS
-================================= */
-  document.addEventListener("DOMContentLoaded", function () {
+  
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
-  /* 1. SCROLL REVEAL */
+  /* =================================
+     1. SCROLL REVEAL
+  ================================= */
 
   const revealElements = document.querySelectorAll(
     "#about, #experience, #projects, #skills, #education, #certifications, #contact, .experience-card, .project-card, .skill-card, .education-card, .cert-item"
   );
 
-  revealElements.forEach(function (element) {
-    element.classList.add("reveal");
-  });
-
   if ("IntersectionObserver" in window) {
+
+    revealElements.forEach(function (element) {
+      element.classList.add("reveal");
+    });
 
     const revealObserver = new IntersectionObserver(
       function (entries, observer) {
-
         entries.forEach(function (entry) {
-
           if (entry.isIntersecting) {
             entry.target.classList.add("visible");
             observer.unobserve(entry.target);
           }
-
         });
-
       },
       {
         threshold: 0.12,
-        rootMargin: "0px 0px -40px 0px"
+        rootMargin: "0px 0px -35px 0px"
       }
     );
 
@@ -1672,16 +2343,12 @@ section {
       revealObserver.observe(element);
     });
 
-  } else {
-
-    revealElements.forEach(function (element) {
-      element.classList.add("visible");
-    });
-
   }
 
 
-  /* 2. ANIMATED STATISTICS COUNTER */
+  /* =================================
+     2. ANIMATED STATISTICS
+  ================================= */
 
   const counters = document.querySelectorAll(".highlight-number");
 
@@ -1689,17 +2356,16 @@ section {
 
     if (element.dataset.animated === "true") return;
 
-    element.dataset.animated = "true";
-
     const originalText = element.textContent.trim();
     const match = originalText.match(/^([\d.]+)(.*)$/);
 
     if (!match) return;
 
+    element.dataset.animated = "true";
+
     const target = parseFloat(match[1]);
     const suffix = match[2];
-
-    const duration = 1800;
+    const duration = 1600;
     const startTime = performance.now();
 
     function updateCounter(currentTime) {
@@ -1709,12 +2375,12 @@ section {
         1
       );
 
-      const easedProgress = 1 - Math.pow(1 - progress, 3);
-      const currentValue = target * easedProgress;
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const value = target * eased;
 
       const displayValue = Number.isInteger(target)
-        ? Math.floor(currentValue)
-        : currentValue.toFixed(1);
+        ? Math.floor(value)
+        : value.toFixed(1);
 
       element.textContent = displayValue + suffix;
 
@@ -1723,27 +2389,21 @@ section {
       } else {
         element.textContent = originalText;
       }
-
     }
 
     requestAnimationFrame(updateCounter);
   }
 
-
   if ("IntersectionObserver" in window) {
 
     const counterObserver = new IntersectionObserver(
       function (entries, observer) {
-
         entries.forEach(function (entry) {
-
           if (entry.isIntersecting) {
             animateCounter(entry.target);
             observer.unobserve(entry.target);
           }
-
         });
-
       },
       { threshold: 0.5 }
     );
@@ -1753,9 +2413,150 @@ section {
     });
 
   } else {
-
     counters.forEach(animateCounter);
+  }
 
+
+  /* =================================
+     3. DARK / LIGHT MODE
+  ================================= */
+
+  const themeButton = document.getElementById("themeToggle");
+  const themeIcon = document.getElementById("themeIcon");
+  const themeLabel = document.getElementById("themeLabel");
+
+  function applyTheme(theme) {
+
+    document.body.setAttribute("data-theme", theme);
+
+    const isDark = theme === "dark";
+
+    if (themeIcon) {
+      themeIcon.textContent = isDark ? "☀" : "☾";
+    }
+
+    if (themeLabel) {
+      themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
+    }
+
+    if (themeButton) {
+      themeButton.setAttribute("aria-pressed", String(isDark));
+      themeButton.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+      );
+    }
+  }
+
+  let savedTheme = "light";
+
+  try {
+    savedTheme = localStorage.getItem("portfolio-theme") || "light";
+  } catch (error) {
+    savedTheme = "light";
+  }
+
+  applyTheme(savedTheme);
+
+  if (themeButton) {
+    themeButton.addEventListener("click", function () {
+
+      const currentTheme =
+        document.body.getAttribute("data-theme") || "light";
+
+      const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+      applyTheme(newTheme);
+
+      try {
+        localStorage.setItem("portfolio-theme", newTheme);
+      } catch (error) {
+        /* Theme still works for this page session */
+      }
+    });
+  }
+
+
+  /* =================================
+     4. ACTIVE NAVIGATION
+  ================================= */
+
+  const navLinks = document.querySelectorAll(
+    '.nav-links a[href^="#"]'
+  );
+
+  const sections = document.querySelectorAll(
+    "main section[id]"
+  );
+
+  if ("IntersectionObserver" in window) {
+
+    const sectionObserver = new IntersectionObserver(
+      function (entries) {
+
+        entries.forEach(function (entry) {
+
+          if (entry.isIntersecting) {
+
+            const currentId = entry.target.id;
+
+            navLinks.forEach(function (link) {
+
+              const isActive =
+                link.getAttribute("href") === "#" + currentId;
+
+              link.classList.toggle("active", isActive);
+
+              if (isActive) {
+                link.setAttribute("aria-current", "location");
+              } else {
+                link.removeAttribute("aria-current");
+              }
+
+            });
+
+          }
+
+        });
+
+      },
+      {
+        rootMargin: "-25% 0px -65% 0px"
+      }
+    );
+
+    sections.forEach(function (section) {
+      sectionObserver.observe(section);
+    });
+  }
+
+
+  /* =================================
+     5. BACK TO TOP BUTTON
+  ================================= */
+
+  const backToTop = document.getElementById("backToTop");
+
+  if (backToTop) {
+
+    window.addEventListener("scroll", function () {
+
+      if (window.scrollY > 450) {
+        backToTop.classList.add("show");
+      } else {
+        backToTop.classList.remove("show");
+      }
+
+    }, { passive: true });
+
+    backToTop.addEventListener("click", function () {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
   }
 
 });
