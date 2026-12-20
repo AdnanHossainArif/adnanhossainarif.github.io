@@ -1960,6 +1960,24 @@ body[data-theme="dark"] .menu-toggle span {
   background: var(--text);
 }
 
+/* Elegant 3D Logo Hover Effect */
+
+.brand img {
+  transition: transform 0.35s ease,
+              filter 0.35s ease;
+  transform-style: preserve-3d;
+  transform: perspective(500px) rotateY(0deg);
+}
+
+.brand:hover img {
+  transform: perspective(500px)
+             rotateY(-12deg)
+             rotateX(5deg)
+             scale(1.05);
+
+  filter: drop-shadow(0 5px 8px rgba(37,99,235,0.25));
+}
+
 </style>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
