@@ -1978,6 +1978,89 @@ body[data-theme="dark"] .menu-toggle span {
   filter: drop-shadow(0 5px 8px rgba(37,99,235,0.25));
 }
 
+
+/* =====================================
+   ELEGANT CONTACT SOCIAL ICONS
+===================================== */
+
+.contact-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Social icon buttons */
+
+.contact-icon {
+  width: 49px;
+  height: 49px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(148,163,184,.45);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.contact-icon:hover {
+  color: #60a5fa;
+  border-color: #60a5fa;
+  background: rgba(37,99,235,.10);
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(37,99,235,.15);
+}
+
+/* Resume button */
+
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 49px;
+  padding: 0 20px;
+  border: 1px solid rgba(148,163,184,.45);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all .3s ease;
+}
+
+.resume-download:hover {
+  color: #60a5fa;
+  border-color: #60a5fa;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(37,99,235,.15);
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .contact-links {
+    gap: 10px;
+  }
+
+  .contact-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .resume-download {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+}
+
 </style>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
@@ -2504,31 +2587,69 @@ body[data-theme="dark"] .menu-toggle span {
           and business operations.
         </p>
 
-        <div class="contact-links">
+        
+<div class="contact-links">
 
-          <a href="mailto:arifhossain0092@gmail.com">
-            Email Me
-          </a>
+  <!-- Email Icon -->
+  <a href="mailto:arifhossain0092@gmail.com"
+     class="contact-icon"
+     aria-label="Email Me"
+     title="Email Me">
 
-          <a href="https://www.linkedin.com/in/md-adnan-hossain-arif/"
-             target="_blank" rel="noopener noreferrer">
-            LinkedIn ↗
-          </a>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="14" rx="2"
+        fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="m4 7 8 6 8-6"
+        fill="none" stroke="currentColor"
+        stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
 
-          <a href="https://github.com/AdnanHossainArif"
-             target="_blank" rel="noopener noreferrer">
-            GitHub ↗
-          </a>
+  </a>
 
-          <a href="assets/Arif_Resume.pdf"
-             target="_blank">
-            Download Resume ↗
-          </a>
+  <!-- LinkedIn Icon -->
+  <a href="https://www.linkedin.com/in/md-adnan-hossain-arif/"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="contact-icon"
+     aria-label="LinkedIn"
+     title="LinkedIn">
 
-        </div>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor"
+        d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.7H4.96V9.13h2.97v9.57ZM6.44 7.82a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44ZM19 18.7h-2.97v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.72V9.13h2.85v1.31h.04c.4-.75 1.37-1.55 2.82-1.55 3.01 0 3.57 1.98 3.57 4.56v5.25Z"/>
+    </svg>
+
+  </a>
+
+  <!-- GitHub Icon -->
+  <a href="https://github.com/AdnanHossainArif"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="contact-icon"
+     aria-label="GitHub"
+     title="GitHub">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor"
+        d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.07c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.61 5.25-5.1 5.53.4.35.75 1.03.75 2.08V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z"/>
+    </svg>
+
+  </a>
+
+  <!-- Download Resume -->
+  <a href="assets/Arif_Resume.pdf"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="resume-download">
+
+    Download Resume ↗
+
+         </a>
+
+       </div>
 
       </div>
-    </section>
+   </section>
 
   </main>
 
