@@ -1978,87 +1978,114 @@ body[data-theme="dark"] .menu-toggle span {
   filter: drop-shadow(0 5px 8px rgba(37,99,235,0.25));
 }
 
-
 /* =====================================
-   ELEGANT CONTACT SOCIAL ICONS
+   PREMIUM LARGE CONTACT SOCIAL ICONS
 ===================================== */
 
 .contact-links {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
-/* Social icon buttons */
+/* Large social icon buttons */
 
-.contact-icon {
-  width: 49px;
-  height: 49px;
+.contact-links a.contact-icon {
+  width: 62px;
+  height: 58px;
+  min-width: 62px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid rgba(148,163,184,.45);
-  border-radius: 12px;
-  color: inherit;
+
+  color: #ffffff !important;
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(203,213,225,0.45);
+  border-radius: 13px;
+
   text-decoration: none;
+  opacity: 1;
+
   transition: all .3s ease;
 }
 
-.contact-icon svg {
-  width: 21px;
-  height: 21px;
+/* Clearly visible icons */
+
+.contact-links a.contact-icon svg {
+  width: 30px;
+  height: 30px;
+  display: block;
+  flex-shrink: 0;
+  opacity: 1;
 }
 
-.contact-icon:hover {
-  color: #60a5fa;
+/* Hover effect */
+
+.contact-links a.contact-icon:hover {
+  color: #ffffff !important;
+  background: rgba(37,99,235,0.18);
   border-color: #60a5fa;
-  background: rgba(37,99,235,.10);
-  transform: translateY(-4px);
-  box-shadow: 0 7px 18px rgba(37,99,235,.15);
+
+  transform: translateY(-5px) scale(1.04);
+
+  box-shadow: 0 8px 22px rgba(37,99,235,0.22);
 }
 
 /* Resume button */
 
-.resume-download {
+.contact-links a.resume-download {
+  min-height: 58px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 49px;
-  padding: 0 20px;
-  border: 1px solid rgba(148,163,184,.45);
-  border-radius: 12px;
-  color: inherit;
-  text-decoration: none;
+  padding: 0 22px;
+
+  color: #ffffff;
+  border: 1px solid rgba(203,213,225,0.45);
+  border-radius: 13px;
+
+  font-size: 14px;
   font-weight: 600;
+  text-decoration: none;
+
   transition: all .3s ease;
 }
 
-.resume-download:hover {
-  color: #60a5fa;
+.contact-links a.resume-download:hover {
+  color: #ffffff;
   border-color: #60a5fa;
-  transform: translateY(-3px);
-  box-shadow: 0 7px 18px rgba(37,99,235,.15);
+  background: rgba(37,99,235,0.18);
+  transform: translateY(-4px);
 }
 
-/* Mobile */
+/* Mobile responsive */
 
 @media (max-width: 480px) {
+
   .contact-links {
-    gap: 10px;
+    gap: 11px;
   }
 
-  .contact-icon {
-    width: 44px;
-    height: 44px;
+  .contact-links a.contact-icon {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
   }
 
-  .resume-download {
-    min-height: 44px;
-    padding: 0 14px;
+  .contact-links a.contact-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .contact-links a.resume-download {
+    min-height: 54px;
+    padding: 0 15px;
     font-size: 12px;
   }
+
 }
 
 </style>
