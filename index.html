@@ -2088,6 +2088,114 @@ body[data-theme="dark"] .menu-toggle span {
 
 }
 
+
+/* ==========================================
+   PREMIUM AMBIENT BACKGROUND ANIMATION
+   Phase 1 - Hero Background Enhancement
+========================================== */
+
+/* Smooth animated gradient - Light Theme */
+.hero {
+  background-size: 180% 180%;
+  animation: heroGradientDrift 18s ease-in-out infinite alternate;
+}
+
+/* Gentle movement of background colours */
+@keyframes heroGradientDrift {
+  0% {
+    background-position: 0% 30%;
+  }
+
+  50% {
+    background-position: 100% 60%;
+  }
+
+  100% {
+    background-position: 30% 100%;
+  }
+}
+
+/* Refined rotating ring */
+.hero::before {
+  animation: geometricRotate 32s linear infinite;
+  border-color: rgba(37, 99, 235, 0.14);
+}
+
+/* Softer floating geometric shape */
+.hero::after {
+  animation: geometricFloat 10s ease-in-out infinite;
+}
+
+/* Dark Theme - Ambient Blue Atmosphere */
+body[data-theme="dark"] .hero {
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(37, 99, 235, 0.30),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(59, 130, 246, 0.12),
+      transparent 42%
+    ),
+    linear-gradient(
+      135deg,
+      #101d32 0%,
+      #152b49 55%,
+      #10243e 100%
+    );
+
+  background-size: 180% 180%;
+  animation: heroGradientDrift 20s ease-in-out infinite alternate;
+}
+
+/* Softer geometric details in Dark Theme */
+body[data-theme="dark"] .hero::before {
+  border-color: rgba(96, 165, 250, 0.18);
+  box-shadow:
+    0 0 0 35px rgba(96, 165, 250, 0.035),
+    0 0 0 75px rgba(96, 165, 250, 0.025);
+}
+
+body[data-theme="dark"] .hero::after {
+  background: linear-gradient(
+    135deg,
+    rgba(96, 165, 250, 0.16),
+    rgba(37, 99, 235, 0.025)
+  );
+}
+
+/* Mobile - Keep animation gentle */
+@media (max-width: 700px) {
+  .hero {
+    background-size: 150% 150%;
+    animation-duration: 24s;
+  }
+
+  body[data-theme="dark"] .hero {
+    background-size: 150% 150%;
+    animation-duration: 26s;
+  }
+
+  .hero::before {
+    animation-duration: 38s;
+  }
+
+  .hero::after {
+    animation-duration: 12s;
+  }
+}
+
+/* Accessibility - Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero,
+  body[data-theme="dark"] .hero,
+  .hero::before,
+  .hero::after {
+    animation: none !important;
+  }
+}
 </style>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
